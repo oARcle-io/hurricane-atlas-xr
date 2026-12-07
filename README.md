@@ -8,7 +8,7 @@ A map of the Caribbean basin lies flat in front of you. Each hurricane is drawn 
 - pick an **island**: Guadeloupe (default, 16.25° N 61.58° W), Martinique, Dominica, Antigua, Saint-Martin, Barbados or Saint Lucia. The island is marked on the map with a 100 km ring, and the panel lists every hurricane in the current filter whose track passed within 100 km;
 - **select a hurricane** by tapping its track in 3D or a row of the list. The other tracks fade, a translucent "curtain" drops from the track to the sea, and a card shows the name, year, maximum category, maximum wind (kt and km/h), minimum pressure (hPa), dates (UTC), closest approach to the island and NHC identifier.
 
-**Download:** the installable APK is attached to the [latest release](https://github.com/oARcle-io/hurricane-atlas-xr/releases/latest).
+**Download:** the installable APK is in this repository: [`apk/hurricane-atlas-xr-debug.apk`](https://github.com/oARcle-io/hurricane-atlas-xr/raw/main/apk/hurricane-atlas-xr-debug.apk) (debug-signed, SHA-256 in `apk/SHA256SUMS.txt`). Install with `adb install apk/hurricane-atlas-xr-debug.apk`.
 **Demo video (< 3 min, real PICO Emulator capture):** see the Devpost submission page.
 
 Submitted to the PICO Space Program "Build with AI" competition: Best Android Track, and Best Use of Agentic Workflow.
