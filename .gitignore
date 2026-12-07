@@ -35,3 +35,4 @@ google-services.json
 
 # Raw source data (downloaded, see README)
 data-raw/
+!apk/hurricane-atlas-xr-debug.apk
